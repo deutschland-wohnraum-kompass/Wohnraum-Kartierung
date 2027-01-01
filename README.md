@@ -31,3 +31,9 @@ Private property records and personal housing research are maintained separately
 ## Project Status
 
 Under development.
+
+## Android application
+
+The native Android application is developed with Kotlin and Jetpack Compose.
+
+See the [Android application documentation](android/README.md) for setup, features, and development instructions.
